@@ -1,0 +1,122 @@
+
+@import url('https://fonts.googleapis.com/css2?family=PT+Sans:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+
+body {
+    margin: 0;
+    padding: 0;
+    width: 98vw;
+    height: 100vh;
+    font-family: "PT Sans", sans-serif;
+}
+
+header {
+    margin: 2em 5vw;
+    font-weight: 400;
+    font-size: 1.2em;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    gap: 100px;
+    align-items: center;
+}
+
+nav a {
+    text-decoration: none;
+    color: black;
+}
+
+.logo {
+    width: 16%;
+    height: 7%;
+}
+
+.nav-links {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around; 
+    gap: 32px;
+
+}
+
+.icons {
+    display: flex;
+    gap: 1em;
+    margin: 1.8em 0;
+}
+
+.icon {
+    width: 2em;
+}
+
+.title {
+    height: 80vh;
+    margin: 3em;
+    display: flex;
+    justify-content: space-between;
+}
+
+.big-image {
+    width: 30vw;
+    height: fit-content;
+}
+
+.title h1 {
+    width: 40vw;
+    font-size: 5em;
+    font-weight: 400;
+    font-family: 'PT Serif';
+    line-height: 1;
+    margin: 0;
+}
+
+
+.left {
+    width: 50vw;
+}
+
+.left p {
+    font-size: 1em;
+}
+
+button {
+    margin-top: 1em;
+    background-color: black;
+    color: white;
+    padding: 1em 1.5em;
+    font-size: 1.2em;
+}
+.direction h1{
+    font-family: 'PT Serif';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 3em;
+    letter-spacing: -0.01em;
+    color: #000000;
+    margin-left: 1em;
+}
+
+.direction{
+    width: 98vw;
+}
+
+.direction div{
+    display: flex;
+    background: rgba(233, 173, 200, 0.62);
+    gap: 5em;
+    padding: 4em 8em;
+    flex-wrap: wrap;
+    width: 80%;
+    justify-content: space-around;
+}
+
+.direction img{
+    border-radius: 2em;
+    width: 100%;
+}
+
+.direction article{
+    width: 31vh;
+    
+}
